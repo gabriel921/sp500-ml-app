@@ -7,6 +7,8 @@ historical price data and technical indicators.
 Built to demonstrate an end-to-end ML pipeline:
 data acquisition → feature engineering → model training → honest evaluation → Streamlit deployment.
 
+![App Screenshot](assets/app_screenshot.png)
+
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-red)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
@@ -115,6 +117,37 @@ python src/retrain.py
 - **App** — Streamlit
 - **Models** — Logistic Regression, Random Forest
 
+---
+
+## How to Run (Quick Reference)
+
+Every time you want to work on or demo this project:
+
+**1. Navigate to the project folder**
+```powershell
+cd C:\Users\gabri\Documents\Projetos\PortfolioIT\sp500-ml-app
+```
+
+**2. Activate the virtual environment**
+```powershell
+venv\Scripts\activate
+```
+
+**3. (Optional) Retrain with latest data**
+```powershell
+python src\retrain.py
+```
+
+**4. Launch the app**
+```powershell
+streamlit run app\streamlit_app.py
+```
+
+**5. When done, stop the app and deactivate**
+```powershell
+# Press Ctrl+C to stop Streamlit, then:
+deactivate
+```
 ---
 
 ## Limitations
