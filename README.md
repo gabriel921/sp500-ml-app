@@ -31,6 +31,7 @@ a complete, rigorous ML pipeline with honest evaluation.
 
 ## Project Structure
 
+```
 sp500-ml-app/
 ├── data/
 │   ├── raw/              # downloaded data (not tracked by git)
@@ -47,7 +48,8 @@ sp500-ml-app/
 ├── app/
 │   └── streamlit_app.py  # web app
 ├── requirements.txt
-└── README.md 
+└── README.md
+```
 
 ---
 
@@ -55,7 +57,7 @@ sp500-ml-app/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/sp500-ml-app.git
+git clone https://github.com/gabriel921/sp500-ml-app.git
 cd sp500-ml-app
 ```
 
@@ -127,5 +129,5 @@ python src/retrain.py
 
 ## Author
 
-Gabriel — BSc student, portfolio project.
+Gabriel — PhD in Computational Chemistry, portfolio project.
 [GitHub](https://github.com/gabriel921)
