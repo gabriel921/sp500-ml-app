@@ -7,6 +7,8 @@ historical price data and technical indicators.
 Built to demonstrate an end-to-end ML pipeline:
 data acquisition → feature engineering → model training → honest evaluation → Streamlit deployment.
 
+**Try it live:** https://sp500-ml-app-necvadorqe4qybfjzlatgc.streamlit.app/
+
 ![App Screenshot](assets/app_screenshot.png)
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
@@ -50,6 +52,7 @@ sp500-ml-app/
 ├── app/
 │   └── streamlit_app.py  # web app
 ├── requirements.txt
+├── requirements_windows.txt
 └── README.md
 ```
 
