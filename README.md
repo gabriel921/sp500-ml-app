@@ -74,6 +74,10 @@ source venv/bin/activate     # macOS/Linux
 ```bash
 pip install -r requirements.txt
 ```
+**Windows users (local development):** use `requirements_windows.txt` instead for the full pinned environment including Windows-specific libraries.
+```powershell
+pip install -r requirements_windows.txt
+```
 
 **4. Run the full pipeline**
 ```bash
@@ -125,7 +129,7 @@ Every time you want to work on or demo this project:
 
 **1. Navigate to the project folder**
 ```powershell
-cd C:\Users\gabri\Documents\Projetos\PortfolioIT\sp500-ml-app
+cd C:\Users\pathtofolder\sp500-ml-app
 ```
 
 **2. Activate the virtual environment**
